@@ -1674,3 +1674,7 @@
 2027-01-01 21:53:09 [INFO] Starting download: https://raw.githubusercontent.com/sportlive18/jio-tv-auto-update-playlist/main/Sport.m3u
 2027-01-01 21:53:09 [ERROR] Download failed: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/sportlive18/jio-tv-auto-update-playlist/main/Sport.m3u
 2027-01-01 21:53:09 [WARNING] No content downloaded, exiting.
+2027-01-02 02:19:59 [INFO] === Scraper run started ===
+2027-01-02 02:19:59 [INFO] Starting download: https://raw.githubusercontent.com/sportlive18/jio-tv-auto-update-playlist/main/Sport.m3u
+2027-01-02 02:19:59 [ERROR] Download failed: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/sportlive18/jio-tv-auto-update-playlist/main/Sport.m3u
+2027-01-02 02:19:59 [WARNING] No content downloaded, exiting.
